@@ -1,0 +1,14 @@
+{
+  "schema": "ein-sound-theme/1",
+  "name": "Tide & Lantern",
+  "clock": { "schema": "ein-clock/1", "numerator": 10, "denominator": 27, "loopBeats": 12, "speed": 1.25 },
+  "rootCents": -200,
+  "scale": "pentatonic",
+  "epoch": 3,
+  "boardEnabled": true,
+  "layers": [
+    { "id": "soil", "name": "Soil", "voice": "glass", "gain": 0.12, "pan": -0.3, "octave": 0, "detuneCents": 0, "pulses": 4, "rotation": 0, "melody": [0, 2, 4, 7], "direction": "forward", "durationBeats": 1.4, "respond": true, "muted": false },
+    { "id": "rain", "name": "Rain", "voice": "kalimba", "gain": 0.08, "pan": 0.35, "octave": 1, "detuneCents": 7, "pulses": 3, "rotation": 1, "melody": [4, 2, 0, -2], "direction": "pingpong", "durationBeats": 0.7, "respond": false, "muted": false },
+    { "id": "layer-3", "name": "Layer 3", "voice": "knock", "gain": 0.123456, "pan": 0, "octave": -1, "detuneCents": 0, "pulses": 5, "rotation": -2, "melody": [0], "direction": "orbit", "durationBeats": 0.5, "respond": false, "muted": true }
+  ]
+}
